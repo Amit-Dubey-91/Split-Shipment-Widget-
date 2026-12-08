@@ -1,0 +1,11 @@
+{
+  "sectionHeading": "Estimated shipment breakdown",
+  "sectionAccessibilityLabel": "Estimated shipment breakdown",
+  "splitShipmentNotice": "Your order is estimated to ship in multiple shipments because a maximum of {{max}} units can be shipped together.",
+  "singleShipmentNotice": "Up to {{max}} physical units can ship together in one shipment.",
+  "shipmentHeading": "Shipment {{number}}",
+  "unitSingular": "{{count}} unit",
+  "unitPlural": "{{count}} units",
+  "quantityLabel": "Qty: {{quantity}}",
+  "selectedShippingMethod": "Shipping method: {{title}}"
+}

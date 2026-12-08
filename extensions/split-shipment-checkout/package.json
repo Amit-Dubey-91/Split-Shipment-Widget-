@@ -1,0 +1,15 @@
+{
+  "name": "split-shipment-checkout",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --test test/calculateShipments.test.js"
+  },
+  "dependencies": {
+    "preact": "^10.10.x",
+    "@preact/signals": "^2.3.x",
+    "@shopify/ui-extensions": "2026.10.x"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "sectionHeading": "Répartition estimée des expéditions",
+  "sectionAccessibilityLabel": "Répartition estimée des expéditions",
+  "splitShipmentNotice": "Votre commande devrait être expédiée en plusieurs colis, car un maximum de {{max}} unités peuvent être expédiées ensemble.",
+  "singleShipmentNotice": "Jusqu'à {{max}} unités physiques peuvent être expédiées ensemble dans un seul colis.",
+  "shipmentHeading": "Expédition {{number}}",
+  "unitSingular": "{{count}} unité",
+  "unitPlural": "{{count}} unités",
+  "quantityLabel": "Qté : {{quantity}}",
+  "selectedShippingMethod": "Mode d'expédition : {{title}}"
+}
